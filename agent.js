@@ -73,7 +73,7 @@ class ArivuSetu {
     }
     getDefaultSettings() {
         return {
-            llm: { provider: 'aipipe', apiKey: 'eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjIyZjEwMDAzMjJAZHMuc3R1ZHkuaWl0bS5hYy5pbiJ9.0INu-IwNuQpaZ0vnqJ-wNO7pcA_Nn8U6vn4QiVleooU', model: 'openai/gpt-4.1-nano', maxTokens: 2000, temperature: 0.7 },
+            llm: { provider: 'aipipe', apiKey: '', model: 'default', maxTokens: 2000, temperature: 0.7 },
             ui: { theme: 'auto', animationsEnabled: true, soundEnabled: false, fontSize: 'medium' },
             voice: { enabled: false, outputEnabled: false, language: 'en-US', speechRate: 1.0 },
             advanced: { autoSave: true, analyticsEnabled: false, maxHistory: 100 }
